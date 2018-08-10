@@ -1,1 +1,1 @@
-Welcome to the gobeansdb wiki!
+[一个简介](http://sunisdown.me/gobeansdb-jia-gou-she-ji.html) 
